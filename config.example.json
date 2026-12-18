@@ -1,0 +1,8 @@
+{
+  "delay_seconds": 2.0,
+  "sources": [
+    {"type": "greenhouse", "board": "REPLACE_WITH_BOARD_TOKEN"},
+    {"type": "lever", "company": "REPLACE_WITH_COMPANY_SLUG"},
+    {"type": "hn", "limit": 200}
+  ]
+}

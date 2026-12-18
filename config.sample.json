@@ -1,0 +1,6 @@
+{
+  "delay_seconds": 0,
+  "sources": [
+    {"type": "file", "path": "sample_data/sample_posts.json"}
+  ]
+}
